@@ -1,1 +1,0 @@
-Thanks for being part of Kescapia! If you have any questions, just open an issue or drop us a message.
